@@ -1,0 +1,99 @@
+@import './styles/variables.css';
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--surface);
+  color: var(--on-surface);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  letter-spacing: -0.04em;
+  font-weight: 600;
+  color: var(--on-surface);
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  border-radius: var(--radius-lg);
+  display: block;
+}
+
+/* Base button styles */
+button {
+  font-family: var(--font-display);
+  cursor: pointer;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Primary Button */
+.btn-primary {
+  background: var(--gradient-signature);
+  color: var(--on-primary);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-smoke);
+}
+
+/* Secondary Button (Ghost) */
+.btn-secondary {
+  background: transparent;
+  border: 1px solid rgba(137, 149, 124, 0.2); /* outline token at 20% */
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background: rgba(137, 149, 124, 0.1);
+}
+
+/* Tertiary Button */
+.btn-tertiary {
+  background: transparent;
+  color: var(--on-surface);
+  padding: 0.5rem 0;
+  border-bottom: 2px solid var(--primary);
+  border-radius: 0;
+}
+
+.btn-tertiary:hover {
+  color: var(--primary);
+}
+
+/* Utility classes */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-xl);
+}
+
+.glass-panel {
+  background: var(--surface-variant);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+}
